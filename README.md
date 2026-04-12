@@ -1,5 +1,3 @@
-<img width="1440" height="340" alt="image" src="https://github.com/user-attachments/assets/6406dbee-5c5d-4225-9808-b4b94095cba2" />
-
 ## 👋 Hi, I’m Yassin Pellicer Lamla  
 **Software Developer • Full-Stack • UPV Graduate**
 
