@@ -1,19 +1,7 @@
 ## 👋 Hi, I’m Yassin Pellicer Lamla  
 **Software Developer • Full-Stack • UPV Graduate**
 
-Welcome! I’m **Yassin**, a Computer Science graduate from UPV with experience in full-stack development. I’m passionate about building modern web apps, learning new technologies, and solving real-world problems.  
-
-Fluent in **English**, intermediate in **French (B1)**, basic **German**, and native in **Spanish** + **Valencian**.
-
-### 🛠 Tech Stack  
-
-- **Front-End:** React, Next.js (advanced)  
-- **Back-End:** Node.js, Express, PHP (Symfony)  
-- **Databases:** PostgreSQL, MongoDB  
-- **UI/UX:** Figma (medium)  
-- **Languages & Typing:** TypeScript, JavaScript, PHP  
-- **Styling:** Tailwind CSS (advanced)  
-- **Version Control:** Git & GitHub (advanced)  
+Welcome! I’m **Yassin**, a Computer Science graduate from UPV with experience in full-stack development.
 
 ### 📫 Let’s Connect  
 
